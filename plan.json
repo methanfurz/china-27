@@ -10,13 +10,7 @@
   {
    "city": "Beijing",
    "plan": "Free in Beijing",
-   "details": "Idea: Jingshan Park for the view over the Forbidden City, then the hutong lanes around the Drum Tower.",
-   "good": ""
-  },
-  {
-   "city": "Beijing",
-   "plan": "Free in Beijing",
-   "details": "Idea: the Great Wall at Mutianyu, up by cable car and down by toboggan.",
+   "details": "Idea: the one big classic of the trip, the Great Wall at Mutianyu, up by cable car and down by toboggan.",
    "good": ""
   },
   {
@@ -26,99 +20,105 @@
    "good": ""
   },
   {
-   "city": "Xi'an",
-   "plan": "Train to Xi'an",
-   "details": "Evening idea: clothes and gadgets in the SAGA mall, then the lights of the Grand Tang Dynasty Everbright City.",
-   "good": "Fast train, 4 to 6 h, from Beijing West to Xi'an North."
-  },
-  {
-   "city": "Xi'an",
-   "plan": "Free in Xi'an",
-   "details": "Idea: the Terracotta Army in the morning, bikes on the city wall later, street food in the Muslim Quarter at night.",
-   "good": ""
-  },
-  {
    "city": "Chengdu",
-   "plan": "Train to Chengdu",
+   "plan": "Fly to Chengdu",
    "details": "Evening idea: shops and giant screens in Taikoo Li and on Chunxi Road.",
-   "good": "Fast train, 3 to 4.5 h, from Xi'an North to Chengdu East."
+   "good": "Flight, about 3 h. The fastest trains take about 7.5 h."
   },
   {
    "city": "Chengdu",
    "plan": "Free in Chengdu",
-   "details": "Idea: pandas early, tea in People's Park, then streetwear in Dongjiao Memory. The Twin Towers are lit up at night.",
+   "details": "Idea: pandas early, streetwear in Dongjiao Memory in the afternoon, and the Twin Towers lit up at night.",
    "good": ""
   },
   {
    "city": "Chongqing",
    "plan": "Train to Chongqing",
-   "details": "Evening idea: Hongyadong lit up. On a Saturday, the free drone show over the rivers usually starts at 20:30.",
+   "details": "Evening idea: Hongyadong lit up, then a night cruise on the two rivers.",
    "good": "Fast train, 1 to 2 h."
   },
   {
    "city": "Chongqing",
    "plan": "Free in Chongqing",
-   "details": "Idea: the train through the apartment block at Liziba, then clothes shopping in Guanyinqiao, and hotpot in the evening.",
+   "details": "Idea: the train through the apartment block at Liziba, the square on the 22nd floor at Kuixinglou, and hotpot in the evening.",
    "good": ""
   },
   {
-   "city": "Changsha",
-   "plan": "Train to Changsha",
-   "details": "Evening idea: clothes shops on Huangxing South Road, neon and street food around Wuyi Square.",
-   "good": "Fast train, about 4 h at best and mostly 5 to 6.5 h. The longest ride of the trip, so pick a fast one."
+   "city": "Chongqing",
+   "plan": "Shopping day in Chongqing",
+   "details": "Idea: clothes in Guanyinqiao, the indoor jungle in The Ring mall, and sunset from the WFC viewing deck.",
+   "good": ""
   },
   {
-   "city": "Changsha",
-   "plan": "Free in Changsha",
-   "details": "Idea: Orange Isle by day, Super Wenheyou in the evening.",
+   "city": "Chongqing",
+   "plan": "Free in Chongqing",
+   "details": "Idea: the Yangtze cable car and vintage clothes in Longmenhao. On a Saturday, the free drone show over the rivers usually starts at 20:30.",
+   "good": ""
+  },
+  {
+   "city": "Wuhan",
+   "plan": "Train to Wuhan",
+   "details": "Evening idea: the light show on the skyscrapers along the Yangtze, from the river bank or a night cruise.",
+   "good": "Fast train, about 5 h at best and often 6 to 6.5 h, so pick a fast one."
+  },
+  {
+   "city": "Wuhan",
+   "plan": "Free in Wuhan",
+   "details": "Idea: the hanging monorail with a glass floor in Optics Valley, then shops and street food on Jianghan Road.",
    "good": ""
   },
   {
    "city": "Shenzhen",
    "plan": "Train to Shenzhen",
    "details": "Evening idea: cheap clothes and street food in Dongmen. If you want something made to measure, order it at Luohu Commercial City tonight.",
-   "good": "Fast train, 2.5 to 4 h, from Changsha South to Shenzhen North."
+   "good": "Fast train, about 4 to 6 h, to Shenzhen North."
   },
   {
    "city": "Shenzhen",
    "plan": "Electronics day in Shenzhen",
    "details": "Idea: Huaqiangbei from the morning, the DJI flagship store in the afternoon, and the Robot 6S Store if there is time.",
-   "good": "Buy expensive things in brand stores. Market stalls are better for accessories. Only buy power banks with a printed CCC (3C) mark, because the flight on day 16 does not allow others."
+   "good": "Buy expensive things in brand stores. Market stalls are better for accessories. Only buy power banks with a printed CCC (3C) mark, because airport security in China can take away others."
   },
   {
    "city": "Shenzhen",
    "plan": "Clothes day in Shenzhen",
-   "details": "Idea: the outlets in Pinghu for sportswear, or a day in Guangzhou or Hong Kong instead.",
+   "details": "Idea: the outlets in Pinghu for sportswear, or a day in Guangzhou with the Canton Tower.",
    "good": ""
   },
   {
-   "city": "Hangzhou",
-   "plan": "Fly to Hangzhou",
-   "details": "Evening idea: a walk along West Lake and the shops at Hubin.",
-   "good": "Flight, about 2 h. The train takes 6 h or more."
+   "city": "Hong Kong",
+   "plan": "Train to Hong Kong",
+   "details": "Evening idea: the skyline from Tsim Sha Tsui, then the Star Ferry across the harbour.",
+   "good": "Fast train, about 20 min to West Kowloon. This leaves mainland China, so take passports. To claim the tax refund for things bought so far, cross at Futian Port instead, which has a refund counter."
   },
   {
-   "city": "Hangzhou",
-   "plan": "Free in Hangzhou",
-   "details": "Idea: rent bikes around West Lake, then clothes on Wulin Road or robots in the Wensan digital district.",
+   "city": "Hong Kong",
+   "plan": "Free in Hong Kong",
+   "details": "Idea: electronics in Sham Shui Po, trainers on Sneaker Street in Mong Kok, and Victoria Peak after dark.",
    "good": ""
   },
   {
    "city": "Shanghai",
-   "plan": "Train to Shanghai",
+   "plan": "Fly to Shanghai",
    "details": "Afternoon idea: order made-to-measure clothes at the South Bund Fabric Market. Evening idea: the skyline from the Bund.",
-   "good": "Fast train, about 1 h, from Hangzhou East to Shanghai Hongqiao."
+   "good": "Flight, about 2.5 h. You enter mainland China again, so keep passports handy."
   },
   {
    "city": "Shanghai",
    "plan": "Shopping day in Shanghai",
-   "details": "Idea: clothes on Anfu Road and Huaihai Road, gadgets at DJI in Xintiandi and Huawei on Nanjing Road, then Lujiazui's towers at night.",
+   "details": "Idea: clothes on Anfu Road and Huaihai Road, gadgets at DJI in Xintiandi and Huawei on Nanjing Road.",
    "good": ""
   },
   {
    "city": "Shanghai",
    "plan": "Free in Shanghai",
-   "details": "Idea: Yu Garden and the old town, or an hour by train to the gardens and canals of Suzhou. Keep the evening for last shopping and packing.",
+   "details": "Idea: Lujiazui's towers by day, teamLab or West Bund later, and the Ferris wheel on the roof of Jing'an Joy City at night.",
+   "good": ""
+  },
+  {
+   "city": "Shanghai",
+   "plan": "Free in Shanghai",
+   "details": "Idea: anything still missing from the list, last shopping and packing. Yu Garden is there for anyone who wants some old Shanghai.",
    "good": ""
   },
   {
@@ -129,13 +129,6 @@
   }
  ],
  "Ideas": [
-  {
-   "item": "Hutong lanes around the Drum Tower",
-   "where": "Beijing",
-   "notes": "Old alleys full of cafés, snacks and small shops.",
-   "how": "Just go",
-   "type": "Culture"
-  },
   {
    "item": "Great Wall at Mutianyu",
    "where": "Beijing",
@@ -186,53 +179,11 @@
    "type": "Shopping"
   },
   {
-   "item": "Grand Tang Dynasty Everbright City",
-   "where": "Xi'an",
-   "notes": "A long pedestrian street with lights, costumes and street shows. Best from 19:00.",
-   "how": "Just go",
-   "type": "Culture"
-  },
-  {
-   "item": "Muslim Quarter",
-   "where": "Xi'an",
-   "notes": "Street food after dark.",
-   "how": "Just go",
-   "type": "City and food"
-  },
-  {
-   "item": "Bikes on the city wall",
-   "where": "Xi'an",
-   "notes": "Rent bikes on top of the old wall. Start at the South Gate and bring money for the deposit.",
-   "how": "Ticket",
-   "type": "Fun"
-  },
-  {
-   "item": "Terracotta Army",
-   "where": "Xi'an",
-   "notes": "Thousands of clay soldiers. Book 3 to 5 days ahead with passports.",
-   "how": "Book ahead",
-   "type": "Culture"
-  },
-  {
-   "item": "SAGA mall in Xiaozhai",
-   "where": "Xi'an",
-   "notes": "Young casual clothes in the basement and gadgets on the first floor. Usually open from 10:00 to 22:00, and a short ride from the Everbright City lights.",
-   "how": "Just go",
-   "type": "Shopping"
-  },
-  {
    "item": "Taikoo Li and Chunxi Road",
    "where": "Chengdu",
    "notes": "Design shops, giant 3D screens and the panda climbing the IFS tower.",
    "how": "Just go",
    "type": "Shopping"
-  },
-  {
-   "item": "Tea in People's Park",
-   "where": "Chengdu",
-   "notes": "Sit down at a tea house and watch the city relax.",
-   "how": "Just go",
-   "type": "Culture"
   },
   {
    "item": "Twin Towers at night",
@@ -312,39 +263,67 @@
    "type": "Shopping"
   },
   {
-   "item": "Wuyi Square at night",
-   "where": "Changsha",
-   "notes": "Neon, bubble tea and crowds of young people until late.",
+   "item": "Kuixinglou",
+   "where": "Chongqing",
+   "notes": "A square that looks like ground level, until you look over the edge and are 22 floors up. The best place to feel how the city is stacked.",
    "how": "Just go",
    "type": "City and food"
   },
   {
-   "item": "Super Wenheyou",
-   "where": "Changsha",
-   "notes": "A food hall built like an old 1980s neighbourhood, over several floors. Looking around is free.",
-   "how": "Just go",
+   "item": "Night cruise on two rivers",
+   "where": "Chongqing",
+   "notes": "About 45 minutes between the lit-up towers. Take an early evening boat, while all the lights are on.",
+   "how": "Ticket",
    "type": "Fun"
   },
   {
-   "item": "Orange Isle",
-   "where": "Changsha",
-   "notes": "A long island park in the river with skyline views. Free.",
-   "how": "Just go",
-   "type": "Culture"
+   "item": "WFC viewing deck",
+   "where": "Chongqing",
+   "notes": "The city from high above, best at sunset. It is in the middle of Jiefangbei.",
+   "how": "Ticket",
+   "type": "City and food"
   },
   {
-   "item": "Yuelu Mountain",
-   "where": "Changsha",
-   "notes": "An easy hill above the university, with an old academy at its foot.",
-   "how": "Just go",
-   "type": "Culture"
-  },
-  {
-   "item": "Huangxing South Road and IFS",
-   "where": "Changsha",
-   "notes": "A long pedestrian street with hundreds of clothes shops. The IFS mall nearby has the bigger brands.",
+   "item": "The Ring mall",
+   "where": "Chongqing",
+   "notes": "A shopping mall with an indoor rainforest and a waterfall over several floors.",
    "how": "Just go",
    "type": "Shopping"
+  },
+  {
+   "item": "Light show on the Yangtze",
+   "where": "Wuhan",
+   "notes": "The skyscrapers on both banks turn into screens in the evening. Watch from the Hankou river bank, or take a night cruise at about 19:00 or 20:30.",
+   "how": "Just go",
+   "type": "City and food"
+  },
+  {
+   "item": "Hanging monorail in Optics Valley",
+   "where": "Wuhan",
+   "notes": "A driverless train that hangs below its track and has a glass floor panel. About 10 km through the tech district.",
+   "how": "Ticket",
+   "type": "Tech"
+  },
+  {
+   "item": "Jianghan Road",
+   "where": "Wuhan",
+   "notes": "A long pedestrian street with shops, neon and street food in Hankou.",
+   "how": "Just go",
+   "type": "Shopping"
+  },
+  {
+   "item": "Chinese designers in Wuhan Tiandi",
+   "where": "Wuhan",
+   "notes": "Shops by independent Chinese fashion designers, with cafés around them.",
+   "how": "Just go",
+   "type": "Shopping"
+  },
+  {
+   "item": "Ferry across the Yangtze",
+   "where": "Wuhan",
+   "notes": "The normal city ferry costs only a few yuan and crosses between the skylines.",
+   "how": "Just go",
+   "type": "Fun"
   },
   {
    "item": "Huaqiangbei",
@@ -375,13 +354,6 @@
    "type": "Tech"
   },
   {
-   "item": "Day in Hong Kong",
-   "where": "Shenzhen",
-   "notes": "15 to 20 min by train to West Kowloon. Take your passports.",
-   "how": "Ticket",
-   "type": "City and food"
-  },
-  {
    "item": "DJI flagship store",
    "where": "Shenzhen",
    "notes": "Drones and cameras from the maker itself, at OCT Harbour. Open daily from 10:00 to 22:00. A safer choice for expensive things than a market stall.",
@@ -410,37 +382,44 @@
    "type": "Shopping"
   },
   {
-   "item": "West Lake by bike or boat",
-   "where": "Hangzhou",
-   "notes": "Free to walk around. Best early or at sunset.",
-   "how": "Just go",
-   "type": "Culture"
-  },
-  {
-   "item": "Tea villages at Longjing",
-   "where": "Hangzhou",
-   "notes": "Green hills and tea tastings just outside the city.",
-   "how": "Just go",
-   "type": "Culture"
-  },
-  {
-   "item": "Wensan digital district",
-   "where": "Hangzhou",
-   "notes": "A high-tech street with a robot restaurant.",
-   "how": "Just go",
-   "type": "Tech"
-  },
-  {
-   "item": "Lingyin Temple",
-   "where": "Hangzhou",
-   "notes": "A large old temple in the forest with rock carvings.",
+   "item": "Ping An Finance Center",
+   "where": "Shenzhen",
+   "notes": "A viewing deck on the 116th floor, above the newest skyline in China. Go shortly before sunset.",
    "how": "Ticket",
-   "type": "Culture"
+   "type": "City and food"
   },
   {
-   "item": "Wulin Road and Hubin",
-   "where": "Hangzhou",
-   "notes": "Wulin Road is the street for clothes and accessories. Hubin, right by West Lake, has the big brands and silk.",
+   "item": "Skyline from Tsim Sha Tsui",
+   "where": "Hong Kong",
+   "notes": "The harbour front opposite the towers of Hong Kong Island. The old nightly light show ended in November 2026, but the skyline is lit every night.",
+   "how": "Just go",
+   "type": "City and food"
+  },
+  {
+   "item": "Star Ferry",
+   "where": "Hong Kong",
+   "notes": "The cheap old ferry across the harbour. Best after dark.",
+   "how": "Ticket",
+   "type": "Fun"
+  },
+  {
+   "item": "Victoria Peak after dark",
+   "where": "Hong Kong",
+   "notes": "The famous view down onto the skyscrapers. Go up by tram or bus.",
+   "how": "Ticket",
+   "type": "City and food"
+  },
+  {
+   "item": "Electronics in Sham Shui Po",
+   "where": "Hong Kong",
+   "notes": "The Golden Computer Arcade for games, consoles and computer parts, and the stalls on Apliu Street for gadgets.",
+   "how": "Just go",
+   "type": "Shopping"
+  },
+  {
+   "item": "Sneaker Street in Mong Kok",
+   "where": "Hong Kong",
+   "notes": "More than 100 shops for trainers and streetwear on Fa Yuen Street. Many open around 11:00. The Ladies' Market is one street away.",
    "how": "Just go",
    "type": "Shopping"
   },
@@ -473,13 +452,6 @@
    "type": "Culture"
   },
   {
-   "item": "Suzhou for a day",
-   "where": "Shanghai",
-   "notes": "Classical gardens and canals, under an hour by train.",
-   "how": "Ticket",
-   "type": "Culture"
-  },
-  {
    "item": "teamLab Borderless",
    "where": "Shanghai",
    "notes": "Rooms full of moving digital art. Pick a time slot a few days ahead.",
@@ -506,6 +478,13 @@
    "notes": "Five floors of tailors. A fitting usually takes 2 to 3 days, so order on the day you arrive. Agree the price before they cut.",
    "how": "Just go",
    "type": "Shopping"
+  },
+  {
+   "item": "Jing'an Joy City rooftop",
+   "where": "Shanghai",
+   "notes": "A Ferris wheel on the roof of a shopping mall, with food and live music around it. Open late.",
+   "how": "Ticket",
+   "type": "Fun"
   }
  ]
 }
