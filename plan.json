@@ -1,0 +1,399 @@
+{
+ "updated": "2026-12-26",
+ "Days": [
+  {
+   "city": "Beijing",
+   "plan": "Arrive in Beijing",
+   "details": "Check in and take it easy. Sanlitun is good for a first evening walk.",
+   "good": ""
+  },
+  {
+   "city": "Beijing",
+   "plan": "Free in Beijing",
+   "details": "Idea: Jingshan Park for the view over the Forbidden City, then the hutong lanes around the Drum Tower.",
+   "good": ""
+  },
+  {
+   "city": "Beijing",
+   "plan": "Free in Beijing",
+   "details": "Idea: the Great Wall at Mutianyu, up by cable car and down by toboggan.",
+   "good": ""
+  },
+  {
+   "city": "Beijing",
+   "plan": "Free in Beijing",
+   "details": "Idea: robots and a driverless taxi in the E-Town district.",
+   "good": ""
+  },
+  {
+   "city": "Xi'an",
+   "plan": "Train to Xi'an",
+   "details": "Evening idea: the lights of the Grand Tang Dynasty Everbright City.",
+   "good": "Fast train, 4 to 6 h, from Beijing West to Xi'an North."
+  },
+  {
+   "city": "Xi'an",
+   "plan": "Free in Xi'an",
+   "details": "Idea: the Terracotta Army in the morning, bikes on the city wall later, street food in the Muslim Quarter at night.",
+   "good": ""
+  },
+  {
+   "city": "Chengdu",
+   "plan": "Train to Chengdu",
+   "details": "Evening idea: Taikoo Li and Chunxi Road.",
+   "good": "Fast train, 3 to 4.5 h, from Xi'an North to Chengdu East."
+  },
+  {
+   "city": "Chengdu",
+   "plan": "Free in Chengdu",
+   "details": "Idea: pandas early, tea in People's Park, the Twin Towers lit up at night.",
+   "good": ""
+  },
+  {
+   "city": "Chongqing",
+   "plan": "Train to Chongqing",
+   "details": "Evening idea: Hongyadong lit up. On a Saturday, the free drone show over the rivers usually starts at 20:30.",
+   "good": "Fast train, 1 to 2 h."
+  },
+  {
+   "city": "Chongqing",
+   "plan": "Free in Chongqing",
+   "details": "Idea: the train through the apartment block at Liziba, the Yangtze cable car, hotpot.",
+   "good": ""
+  },
+  {
+   "city": "Changsha",
+   "plan": "Train to Changsha",
+   "details": "Evening idea: neon and street food around Wuyi Square.",
+   "good": "Fast train, about 4 h at best and mostly 5 to 6.5 h. The longest ride of the trip, so pick a fast one."
+  },
+  {
+   "city": "Changsha",
+   "plan": "Free in Changsha",
+   "details": "Idea: Orange Isle by day, Super Wenheyou in the evening.",
+   "good": ""
+  },
+  {
+   "city": "Shenzhen",
+   "plan": "Train to Shenzhen",
+   "details": "Evening idea: the skyline from Shenzhen Bay.",
+   "good": "Fast train, 2.5 to 4 h, from Changsha South to Shenzhen North."
+  },
+  {
+   "city": "Shenzhen",
+   "plan": "Free in Shenzhen",
+   "details": "Idea: gadgets in Huaqiangbei, then the Robot 6S Store.",
+   "good": ""
+  },
+  {
+   "city": "Shenzhen",
+   "plan": "Free in Shenzhen",
+   "details": "Idea: a day in Guangzhou or Hong Kong, both under an hour by fast train.",
+   "good": ""
+  },
+  {
+   "city": "Hangzhou",
+   "plan": "Fly to Hangzhou",
+   "details": "Evening idea: a walk along West Lake.",
+   "good": "Flight, about 2 h. The train takes 6 h or more."
+  },
+  {
+   "city": "Hangzhou",
+   "plan": "Free in Hangzhou",
+   "details": "Idea: rent bikes around West Lake, then robots in the Wensan digital district.",
+   "good": ""
+  },
+  {
+   "city": "Shanghai",
+   "plan": "Train to Shanghai",
+   "details": "Evening idea: the skyline from the Bund.",
+   "good": "Fast train, about 1 h, from Hangzhou East to Shanghai Hongqiao."
+  },
+  {
+   "city": "Shanghai",
+   "plan": "Free in Shanghai",
+   "details": "Idea: Lujiazui's towers by day, West Bund by evening.",
+   "good": ""
+  },
+  {
+   "city": "Shanghai",
+   "plan": "Free in Shanghai",
+   "details": "Idea: Yu Garden and the old town, or an hour by train to the gardens and canals of Suzhou.",
+   "good": ""
+  },
+  {
+   "city": "Shanghai",
+   "plan": "Fly home",
+   "details": "Ride the Maglev to Pudong Airport, 30 km in about 8 minutes.",
+   "good": ""
+  }
+ ],
+ "Ideas": [
+  {
+   "item": "Hutong lanes around the Drum Tower",
+   "where": "Beijing",
+   "notes": "Old alleys full of cafés, snacks and small shops.",
+   "how": "Just go",
+   "type": "Culture"
+  },
+  {
+   "item": "Great Wall at Mutianyu",
+   "where": "Beijing",
+   "notes": "Cable car up, toboggan down. Allow a full day.",
+   "how": "Ticket",
+   "type": "Culture"
+  },
+  {
+   "item": "Forbidden City",
+   "where": "Beijing",
+   "notes": "The big sight. Tickets sell out, so book with passports about a week ahead. Jingshan Park behind it gives the view from above.",
+   "how": "Book ahead",
+   "type": "Culture"
+  },
+  {
+   "item": "E-Town robots",
+   "where": "Beijing",
+   "notes": "A mall with 100+ robots, and WeRide driverless taxis nearby. WeRide takes under 18s only with a parent, and Pony.ai taxis are adults only. Ask the hotel to help with the robot mall booking.",
+   "how": "Book ahead",
+   "type": "Tech"
+  },
+  {
+   "item": "Sanlitun at night",
+   "where": "Beijing",
+   "notes": "Screens, streetwear and food.",
+   "how": "Just go",
+   "type": "City and food"
+  },
+  {
+   "item": "Grand Tang Dynasty Everbright City",
+   "where": "Xi'an",
+   "notes": "A long pedestrian street with lights, costumes and street shows. Best from 19:00.",
+   "how": "Just go",
+   "type": "Culture"
+  },
+  {
+   "item": "Muslim Quarter",
+   "where": "Xi'an",
+   "notes": "Street food after dark.",
+   "how": "Just go",
+   "type": "City and food"
+  },
+  {
+   "item": "Bikes on the city wall",
+   "where": "Xi'an",
+   "notes": "Rent bikes on top of the old wall. Start at the South Gate and bring money for the deposit.",
+   "how": "Ticket",
+   "type": "Fun"
+  },
+  {
+   "item": "Terracotta Army",
+   "where": "Xi'an",
+   "notes": "Thousands of clay soldiers. Book 3 to 5 days ahead with passports.",
+   "how": "Book ahead",
+   "type": "Culture"
+  },
+  {
+   "item": "Taikoo Li and Chunxi Road",
+   "where": "Chengdu",
+   "notes": "Design shops, giant 3D screens and the panda climbing the IFS tower.",
+   "how": "Just go",
+   "type": "City and food"
+  },
+  {
+   "item": "Tea in People's Park",
+   "where": "Chengdu",
+   "notes": "Sit down at a tea house and watch the city relax.",
+   "how": "Just go",
+   "type": "Culture"
+  },
+  {
+   "item": "Twin Towers at night",
+   "where": "Chengdu",
+   "notes": "Two towers that become giant light screens.",
+   "how": "Just go",
+   "type": "Tech"
+  },
+  {
+   "item": "Giant panda base",
+   "where": "Chengdu",
+   "notes": "Go early, when the pandas are active. Book a few days ahead.",
+   "how": "Book ahead",
+   "type": "Fun"
+  },
+  {
+   "item": "Science Fiction Museum",
+   "where": "Chengdu",
+   "notes": "The building by Zaha Hadid's studio is worth the trip alone. Free, but needs a reservation. Closed on Mondays.",
+   "how": "Book ahead",
+   "type": "Tech"
+  },
+  {
+   "item": "Liziba station",
+   "where": "Chongqing",
+   "notes": "The monorail runs straight through an apartment block. Watch from below, then ride it.",
+   "how": "Just go",
+   "type": "City and food"
+  },
+  {
+   "item": "Hongyadong at night",
+   "where": "Chongqing",
+   "notes": "A lit-up stack of houses on the cliff. Best seen from the bridge.",
+   "how": "Just go",
+   "type": "City and food"
+  },
+  {
+   "item": "Saturday drone show",
+   "where": "Chongqing",
+   "notes": "Free, usually at 20:30 on Saturdays. Watch from Nanbin Road or Jiangbeizui. The city confirms dates month by month.",
+   "how": "Just go",
+   "type": "Tech"
+  },
+  {
+   "item": "Yangtze cable car",
+   "where": "Chongqing",
+   "notes": "A short ride over the river. Go early to avoid the queue.",
+   "how": "Ticket",
+   "type": "Fun"
+  },
+  {
+   "item": "Hotpot",
+   "where": "Chongqing",
+   "notes": "The city's own dish. Ask for a split pot if you don't like it hot.",
+   "how": "Just go",
+   "type": "City and food"
+  },
+  {
+   "item": "Wuyi Square at night",
+   "where": "Changsha",
+   "notes": "Neon, bubble tea and crowds of young people until late.",
+   "how": "Just go",
+   "type": "City and food"
+  },
+  {
+   "item": "Super Wenheyou",
+   "where": "Changsha",
+   "notes": "A food hall built like an old 1980s neighbourhood, over several floors. Looking around is free.",
+   "how": "Just go",
+   "type": "Fun"
+  },
+  {
+   "item": "Orange Isle",
+   "where": "Changsha",
+   "notes": "A long island park in the river with skyline views. Free.",
+   "how": "Just go",
+   "type": "Culture"
+  },
+  {
+   "item": "Yuelu Mountain",
+   "where": "Changsha",
+   "notes": "An easy hill above the university, with an old academy at its foot.",
+   "how": "Just go",
+   "type": "Culture"
+  },
+  {
+   "item": "Huaqiangbei",
+   "where": "Shenzhen",
+   "notes": "The giant electronics market: gadgets, drones and parts over many floors.",
+   "how": "Just go",
+   "type": "Tech"
+  },
+  {
+   "item": "Robot 6S Store",
+   "where": "Shenzhen",
+   "notes": "Humanoid robots, robot dogs and robot boxing. Walk in, about 49 to 69 yuan.",
+   "how": "Ticket",
+   "type": "Tech"
+  },
+  {
+   "item": "Food by drone in Talent Park",
+   "where": "Shenzhen",
+   "notes": "A drone brings lunch to a locker in the park. It was paused in November 2026, so check first.",
+   "how": "Just go",
+   "type": "Tech"
+  },
+  {
+   "item": "Day in Guangzhou",
+   "where": "Shenzhen",
+   "notes": "30 to 45 min by train: Canton Tower, and a WeRide driverless taxi in Huangpu (under 18s only with a parent).",
+   "how": "Ticket",
+   "type": "Tech"
+  },
+  {
+   "item": "Day in Hong Kong",
+   "where": "Shenzhen",
+   "notes": "15 to 20 min by train to West Kowloon. Take your passports.",
+   "how": "Ticket",
+   "type": "City and food"
+  },
+  {
+   "item": "West Lake by bike or boat",
+   "where": "Hangzhou",
+   "notes": "Free to walk around. Best early or at sunset.",
+   "how": "Just go",
+   "type": "Culture"
+  },
+  {
+   "item": "Tea villages at Longjing",
+   "where": "Hangzhou",
+   "notes": "Green hills and tea tastings just outside the city.",
+   "how": "Just go",
+   "type": "Culture"
+  },
+  {
+   "item": "Wensan digital district",
+   "where": "Hangzhou",
+   "notes": "A high-tech street with a robot restaurant.",
+   "how": "Just go",
+   "type": "Tech"
+  },
+  {
+   "item": "Lingyin Temple",
+   "where": "Hangzhou",
+   "notes": "A large old temple in the forest with rock carvings.",
+   "how": "Ticket",
+   "type": "Culture"
+  },
+  {
+   "item": "The Bund at night",
+   "where": "Shanghai",
+   "notes": "The classic skyline view.",
+   "how": "Just go",
+   "type": "City and food"
+  },
+  {
+   "item": "Lujiazui towers",
+   "where": "Shanghai",
+   "notes": "Walk the round footbridge between the skyscrapers. Shanghai Tower has the high viewing deck.",
+   "how": "Ticket",
+   "type": "Tech"
+  },
+  {
+   "item": "West Bund and Huaihai Road",
+   "where": "Shanghai",
+   "notes": "Riverside, galleries, skate spots and streetwear.",
+   "how": "Just go",
+   "type": "Fun"
+  },
+  {
+   "item": "Yu Garden and the old town",
+   "where": "Shanghai",
+   "notes": "Old roofs, snacks and lanterns.",
+   "how": "Ticket",
+   "type": "Culture"
+  },
+  {
+   "item": "Suzhou for a day",
+   "where": "Shanghai",
+   "notes": "Classical gardens and canals, under an hour by train.",
+   "how": "Ticket",
+   "type": "Culture"
+  },
+  {
+   "item": "teamLab Borderless",
+   "where": "Shanghai",
+   "notes": "Rooms full of moving digital art. Pick a time slot a few days ahead.",
+   "how": "Book ahead",
+   "type": "Fun"
+  }
+ ]
+}
