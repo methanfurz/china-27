@@ -4,7 +4,7 @@
   {
    "city": "Beijing",
    "plan": "Arrive in Beijing",
-   "details": "Check in and take it easy. Sanlitun is good for a first evening walk.",
+   "details": "Check in and take it easy. Evening idea: Sanlitun, with the Xiaomi, Huawei and Apple stores close together.",
    "good": ""
   },
   {
@@ -21,14 +21,14 @@
   },
   {
    "city": "Beijing",
-   "plan": "Free in Beijing",
-   "details": "Idea: robots and a driverless taxi in the E-Town district.",
+   "plan": "Robots and shopping in Beijing",
+   "details": "Idea: robots and a driverless taxi in the E-Town district in the morning, then young fashion in Xidan.",
    "good": ""
   },
   {
    "city": "Xi'an",
    "plan": "Train to Xi'an",
-   "details": "Evening idea: the lights of the Grand Tang Dynasty Everbright City.",
+   "details": "Evening idea: clothes and gadgets in the SAGA mall, then the lights of the Grand Tang Dynasty Everbright City.",
    "good": "Fast train, 4 to 6 h, from Beijing West to Xi'an North."
   },
   {
@@ -40,13 +40,13 @@
   {
    "city": "Chengdu",
    "plan": "Train to Chengdu",
-   "details": "Evening idea: Taikoo Li and Chunxi Road.",
+   "details": "Evening idea: shops and giant screens in Taikoo Li and on Chunxi Road.",
    "good": "Fast train, 3 to 4.5 h, from Xi'an North to Chengdu East."
   },
   {
    "city": "Chengdu",
    "plan": "Free in Chengdu",
-   "details": "Idea: pandas early, tea in People's Park, the Twin Towers lit up at night.",
+   "details": "Idea: pandas early, tea in People's Park, then streetwear in Dongjiao Memory. The Twin Towers are lit up at night.",
    "good": ""
   },
   {
@@ -58,13 +58,13 @@
   {
    "city": "Chongqing",
    "plan": "Free in Chongqing",
-   "details": "Idea: the train through the apartment block at Liziba, the Yangtze cable car, hotpot.",
+   "details": "Idea: the train through the apartment block at Liziba, then clothes shopping in Guanyinqiao, and hotpot in the evening.",
    "good": ""
   },
   {
    "city": "Changsha",
    "plan": "Train to Changsha",
-   "details": "Evening idea: neon and street food around Wuyi Square.",
+   "details": "Evening idea: clothes shops on Huangxing South Road, neon and street food around Wuyi Square.",
    "good": "Fast train, about 4 h at best and mostly 5 to 6.5 h. The longest ride of the trip, so pick a fast one."
   },
   {
@@ -76,56 +76,56 @@
   {
    "city": "Shenzhen",
    "plan": "Train to Shenzhen",
-   "details": "Evening idea: the skyline from Shenzhen Bay.",
+   "details": "Evening idea: cheap clothes and street food in Dongmen. If you want something made to measure, order it at Luohu Commercial City tonight.",
    "good": "Fast train, 2.5 to 4 h, from Changsha South to Shenzhen North."
   },
   {
    "city": "Shenzhen",
-   "plan": "Free in Shenzhen",
-   "details": "Idea: gadgets in Huaqiangbei, then the Robot 6S Store.",
-   "good": ""
+   "plan": "Electronics day in Shenzhen",
+   "details": "Idea: Huaqiangbei from the morning, the DJI flagship store in the afternoon, and the Robot 6S Store if there is time.",
+   "good": "Buy expensive things in brand stores. Market stalls are better for accessories. Only buy power banks with a printed CCC (3C) mark, because the flight on day 16 does not allow others."
   },
   {
    "city": "Shenzhen",
-   "plan": "Free in Shenzhen",
-   "details": "Idea: a day in Guangzhou or Hong Kong, both under an hour by fast train.",
+   "plan": "Clothes day in Shenzhen",
+   "details": "Idea: the outlets in Pinghu for sportswear, or a day in Guangzhou or Hong Kong instead.",
    "good": ""
   },
   {
    "city": "Hangzhou",
    "plan": "Fly to Hangzhou",
-   "details": "Evening idea: a walk along West Lake.",
+   "details": "Evening idea: a walk along West Lake and the shops at Hubin.",
    "good": "Flight, about 2 h. The train takes 6 h or more."
   },
   {
    "city": "Hangzhou",
    "plan": "Free in Hangzhou",
-   "details": "Idea: rent bikes around West Lake, then robots in the Wensan digital district.",
+   "details": "Idea: rent bikes around West Lake, then clothes on Wulin Road or robots in the Wensan digital district.",
    "good": ""
   },
   {
    "city": "Shanghai",
    "plan": "Train to Shanghai",
-   "details": "Evening idea: the skyline from the Bund.",
+   "details": "Afternoon idea: order made-to-measure clothes at the South Bund Fabric Market. Evening idea: the skyline from the Bund.",
    "good": "Fast train, about 1 h, from Hangzhou East to Shanghai Hongqiao."
   },
   {
    "city": "Shanghai",
-   "plan": "Free in Shanghai",
-   "details": "Idea: Lujiazui's towers by day, West Bund by evening.",
+   "plan": "Shopping day in Shanghai",
+   "details": "Idea: clothes on Anfu Road and Huaihai Road, gadgets at DJI in Xintiandi and Huawei on Nanjing Road, then Lujiazui's towers at night.",
    "good": ""
   },
   {
    "city": "Shanghai",
    "plan": "Free in Shanghai",
-   "details": "Idea: Yu Garden and the old town, or an hour by train to the gardens and canals of Suzhou.",
+   "details": "Idea: Yu Garden and the old town, or an hour by train to the gardens and canals of Suzhou. Keep the evening for last shopping and packing.",
    "good": ""
   },
   {
    "city": "Shanghai",
    "plan": "Fly home",
    "details": "Ride the Maglev to Pudong Airport, 30 km in about 8 minutes.",
-   "good": ""
+   "good": "Allow about an hour extra at the airport for the tax refund. Keep the goods unused and within reach until customs has seen them."
   }
  ],
  "Ideas": [
@@ -165,6 +165,27 @@
    "type": "City and food"
   },
   {
+   "item": "Phones and clothes in Taikoo Li Sanlitun",
+   "where": "Beijing",
+   "notes": "Xiaomi, Huawei and Apple stores close together for trying out gadgets, plus fashion brands and a very large Adidas store.",
+   "how": "Just go",
+   "type": "Shopping"
+  },
+  {
+   "item": "Xidan for young fashion",
+   "where": "Beijing",
+   "notes": "Joy City and Xidan The New: streetwear, Chinese designers and pop-up shops.",
+   "how": "Just go",
+   "type": "Shopping"
+  },
+  {
+   "item": "Custom clothes at Silk Street",
+   "where": "Beijing",
+   "notes": "Tailors make clothes in a few days, so order early in the stay. Bargain hard, and skip anything with a famous logo.",
+   "how": "Just go",
+   "type": "Shopping"
+  },
+  {
    "item": "Grand Tang Dynasty Everbright City",
    "where": "Xi'an",
    "notes": "A long pedestrian street with lights, costumes and street shows. Best from 19:00.",
@@ -193,11 +214,18 @@
    "type": "Culture"
   },
   {
+   "item": "SAGA mall in Xiaozhai",
+   "where": "Xi'an",
+   "notes": "Young casual clothes in the basement and gadgets on the first floor. Usually open from 10:00 to 22:00, and a short ride from the Everbright City lights.",
+   "how": "Just go",
+   "type": "Shopping"
+  },
+  {
    "item": "Taikoo Li and Chunxi Road",
    "where": "Chengdu",
    "notes": "Design shops, giant 3D screens and the panda climbing the IFS tower.",
    "how": "Just go",
-   "type": "City and food"
+   "type": "Shopping"
   },
   {
    "item": "Tea in People's Park",
@@ -226,6 +254,13 @@
    "notes": "The building by Zaha Hadid's studio is worth the trip alone. Free, but needs a reservation. Closed on Mondays.",
    "how": "Book ahead",
    "type": "Tech"
+  },
+  {
+   "item": "Streetwear in Dongjiao Memory",
+   "where": "Chengdu",
+   "notes": "An old factory area with music, hip hop fashion, trainers and small designer shops.",
+   "how": "Just go",
+   "type": "Shopping"
   },
   {
    "item": "Liziba station",
@@ -263,6 +298,20 @@
    "type": "City and food"
   },
   {
+   "item": "Guanyinqiao",
+   "where": "Chongqing",
+   "notes": "The best area here for young fashion: big malls, plus an underground mall with small, cheap labels. Metro lines 3 and 9.",
+   "how": "Just go",
+   "type": "Shopping"
+  },
+  {
+   "item": "Vintage clothes in Longmenhao Old Street",
+   "where": "Chongqing",
+   "notes": "Lingyu Vintage has several themed rooms of second-hand clothes, in an old street by the river.",
+   "how": "Just go",
+   "type": "Shopping"
+  },
+  {
    "item": "Wuyi Square at night",
    "where": "Changsha",
    "notes": "Neon, bubble tea and crowds of young people until late.",
@@ -291,11 +340,18 @@
    "type": "Culture"
   },
   {
+   "item": "Huangxing South Road and IFS",
+   "where": "Changsha",
+   "notes": "A long pedestrian street with hundreds of clothes shops. The IFS mall nearby has the bigger brands.",
+   "how": "Just go",
+   "type": "Shopping"
+  },
+  {
    "item": "Huaqiangbei",
    "where": "Shenzhen",
-   "notes": "The giant electronics market: gadgets, drones and parts over many floors.",
+   "notes": "The giant electronics market. Yuanwang Digital Mall for phones, Longsheng for earbuds and watches, Wanshang for game consoles, SEG for computer parts. Go in the morning, compare 3 or 4 stalls and test before paying.",
    "how": "Just go",
-   "type": "Tech"
+   "type": "Shopping"
   },
   {
    "item": "Robot 6S Store",
@@ -326,6 +382,34 @@
    "type": "City and food"
   },
   {
+   "item": "DJI flagship store",
+   "where": "Shenzhen",
+   "notes": "Drones and cameras from the maker itself, at OCT Harbour. Open daily from 10:00 to 22:00. A safer choice for expensive things than a market stall.",
+   "how": "Just go",
+   "type": "Shopping"
+  },
+  {
+   "item": "Dongmen",
+   "where": "Shenzhen",
+   "notes": "Cheap clothes, shoes and street food in the old town. Shops are open from about 10:00 to 22:00. Bargain in the Baima clothes market.",
+   "how": "Just go",
+   "type": "Shopping"
+  },
+  {
+   "item": "Tailors in Luohu Commercial City",
+   "where": "Shenzhen",
+   "notes": "Suits, shirts and dresses made to measure in 2 to 3 days, mainly on the fifth floor. Go on the first evening to have them ready in time.",
+   "how": "Just go",
+   "type": "Shopping"
+  },
+  {
+   "item": "Outlets in Pinghu",
+   "where": "Shenzhen",
+   "notes": "More than 100 brand shops with discounts, mostly sportswear such as Nike and Adidas. It is far from the centre, so allow half a day.",
+   "how": "Just go",
+   "type": "Shopping"
+  },
+  {
    "item": "West Lake by bike or boat",
    "where": "Hangzhou",
    "notes": "Free to walk around. Best early or at sunset.",
@@ -352,6 +436,13 @@
    "notes": "A large old temple in the forest with rock carvings.",
    "how": "Ticket",
    "type": "Culture"
+  },
+  {
+   "item": "Wulin Road and Hubin",
+   "where": "Hangzhou",
+   "notes": "Wulin Road is the street for clothes and accessories. Hubin, right by West Lake, has the big brands and silk.",
+   "how": "Just go",
+   "type": "Shopping"
   },
   {
    "item": "The Bund at night",
@@ -394,6 +485,27 @@
    "notes": "Rooms full of moving digital art. Pick a time slot a few days ahead.",
    "how": "Book ahead",
    "type": "Fun"
+  },
+  {
+   "item": "Anfu Road and Wukang Road",
+   "where": "Shanghai",
+   "notes": "Young fashion under old trees. The Adidas Originals store there can customise shirts and trainers.",
+   "how": "Just go",
+   "type": "Shopping"
+  },
+  {
+   "item": "DJI and Huawei flagship stores",
+   "where": "Shanghai",
+   "notes": "DJI is in Xintiandi and Huawei on Nanjing Road. A last chance for gadgets before the flight home.",
+   "how": "Just go",
+   "type": "Shopping"
+  },
+  {
+   "item": "South Bund Fabric Market",
+   "where": "Shanghai",
+   "notes": "Five floors of tailors. A fitting usually takes 2 to 3 days, so order on the day you arrive. Agree the price before they cut.",
+   "how": "Just go",
+   "type": "Shopping"
   }
  ]
 }
